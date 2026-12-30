@@ -57,7 +57,7 @@ plugins:
 
 author:
   name   : "Ryan A Compton"
-  avatar : "/assets/images/Thoughtful Portrait in an Academic Library.png"
+  avatar : "assets/images/Olive Hoodie Portrait in a Sunlit Library.png"
   bio    : "University of Manitoba<br> Canadian Dev Econ Study Group<br> Defence & Security Econ Workshop"
   links:
     - label: "Winnipeg"
